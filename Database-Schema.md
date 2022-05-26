@@ -13,7 +13,9 @@
 | ------------- | ------------- | -------------  |    
 | id            | integer       |  not null, primary key  |
 | name        | string        |  not null,  |
-| address        | string        |  not null,  |
+| city       | string        |  not null,  |
+| state        | string        |  not null,  |
+| image       | string        |  not null,  |
 | price       | integer        |  not null |
 | description        | string        |  not null,  |
 | userId        | integer       |  not null, foreign key |
