@@ -21,7 +21,12 @@
 - Logged in users can edit and delete their own spots.
 - All users can view all the spots being hosted.
 
-## 4. Production
+## 4. Reviews
+* Logged in users can post reviews on spots.
+* Logged in users can edit and delete their own reviews.
+* All users can view reviews on spots.
+
+## 5. Production
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
